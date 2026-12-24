@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/XXXKISAME/lantern-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/XXXKISAME/lantern-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 # Lantern Vale — an open world errand
 
 A complete, original 2D open-world game in one static HTML file. No network
